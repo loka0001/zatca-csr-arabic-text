@@ -1,0 +1,13 @@
+template,text,signature,serial,location,industry
+production,English,valid,same,same,same
+production,Arabic,valid,same,same,same
+production,Mixed,valid,same,same,same
+simulation,English,valid,same,same,same
+simulation,Arabic,valid,same,same,same
+simulation,Mixed,valid,same,same,same
+sandbox,English,valid,same,same,same
+sandbox,Arabic,valid,same,same,same
+sandbox,Mixed,valid,same,same,same
+
+sent: [تجارة التجزئة] 25 bytes
+read: [تجارة التجزئة] 25 bytes

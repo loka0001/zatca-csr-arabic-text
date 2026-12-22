@@ -1,0 +1,7 @@
+template,text,signature,serial,location,industry
+production,Outer spaces,valid,same,same,changed
+simulation,Outer spaces,valid,same,same,changed
+sandbox,Outer spaces,valid,same,same,changed
+
+sent: [ Retail ] 8 bytes
+read: [Retail] 6 bytes
