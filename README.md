@@ -1,5 +1,7 @@
 # The signature is valid, the Arabic text is not
 
+[![verify](https://github.com/loka0001/zatca-csr-arabic-text/actions/workflows/verify.yml/badge.svg)](https://github.com/loka0001/zatca-csr-arabic-text/actions/workflows/verify.yml)
+
 A reproduction of a text encoding problem in [SallaApp/ZATCA](https://github.com/SallaApp/ZATCA), with a fix that adds no dependency.
 
 ![Whiteboard: a merchant types an Arabic business category, the certificate request is signed correctly, and the text reads back broken](board.png)
@@ -36,6 +38,17 @@ It creates nine requests with the original library and nine with the fixed one: 
 | --- | --- | --- |
 | Valid signatures | 9 of 9 | 9 of 9 |
 | Requests with all text intact | 3 of 9, English only | 9 of 9 |
+
+![Output of run.sh: Arabic text broken before the fix and intact after it (production rows shown)](docs/run.png)
+
+`run.sh` exits non-zero if any output differs from [`expected/`](expected), and CI runs it on every push.
+
+```
+run.sh            build and run the comparison
+demo/             PHP writes the requests, Ruby reads them back
+fix.diff          the change to the library, with its tests
+expected/         recorded output before and after
+```
 
 ## The fix
 
